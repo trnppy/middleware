@@ -1,0 +1,12 @@
+!!Use at your own risk!!
+
+A single-file, block world themed ADS-B tracker
+Sits in front of your dump1090-fa container and serves a pixel-art map limited to your local airspace
+
+dump1090 should be running as per parent directory instructions
+Confirm with: curl -s http://localhost:8080/data/aircraft.json | head -c 200
+
+$ python3 blocksky.py --port 30080 --dump1090 http://127.0.0.1:8080
+BlockSky running:  http://localhost:30080
+dump1090 upstream: http://127.0.0.1:8080
+

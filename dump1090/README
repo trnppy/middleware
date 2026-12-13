@@ -51,5 +51,6 @@ curl -s http://localhost:8080/data/aircraft.json | head -c 200
 { "now" : 1781818726.1,
   "messages" : 4782189,
   "aircraft" : [
-    {"hex":"ac6e51","gs":416.5,"track":35.5,"geom_rate":0,"version":0,"nac_v":1,"mlat":[],"tisb":[],"messages":6,"seen":0.5,"rssi":-34.devops@dev13:~/src/middleware/dump1090$ 
+    {"hex":"ac6e51","gs":416.5,"track":35.5,"geom_rate":0,"version":0,"nac_v":1,"mlat":[],"tisb":[],"messages":6,"seen":0.5,"rssi":-34
+
 
